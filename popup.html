@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Store Copy Paste</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Store Copy Paste</h1>
+        <div class="keys-container" id="keysContainer">
+            <!-- Keys will be dynamically added here -->
+        </div>
+        <button class="add-btn" id="addBtn">
+            <span class="plus-icon">+</span>
+        </button>
+    </div>
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <h2>Add New Entry</h2>
+            <div class="form-group">
+                <label for="keyInput">Key</label>
+                <input type="text" id="keyInput" placeholder="Enter key">
+            </div>
+            <div class="form-group">
+                <label for="valueInput">Pair</label>
+                <input type="text" id="valueInput" placeholder="Enter value">
+            </div>
+            <div class="modal-buttons">
+                <button class="btn cancel-btn" id="cancelBtn">Cancel</button>
+                <button class="btn save-btn" id="saveBtn">Save</button>
+            </div>
+        </div>
+    </div>
+    <div class="toast" id="toast"></div>
+    <script src="popup.js"></script>
+</body>
+</html>
